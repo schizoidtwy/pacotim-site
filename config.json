@@ -1,0 +1,31 @@
+{
+  "schema": "crs-config",
+  "schemaVersion": 1,
+  "configVersion": "2026-12-07.1",
+  "minExtensionVersion": "0.0.1",
+  "killSwitch": {
+    "enabled": false,
+    "message": null
+  },
+  "tax": {
+    "limitUSD": 50,
+    "iiRate": 0.6,
+    "iiDeductionUSD": 30,
+    "iiRateUnderLimit": 0,
+    "icmsDefaultRate": 0.17,
+    "icmsRateByUF": {
+      "SP": 0.17
+    },
+    "smallPackageSubsidy": "none"
+  },
+  "defaults": {
+    "marginBaseUSD": 48.5,
+    "priceVolatilityPct": 0.11,
+    "checkoutTolerancePct": 0.02
+  },
+  "shipping": {
+    "freeThresholdBRL": 69,
+    "intlFeeBRL": 12,
+    "nationalFeeBRL": 15
+  }
+}

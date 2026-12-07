@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Política de Privacidade — Pacotim</title>
+    <link rel="icon" type="image/png" href="./icon-128.png" />
+    <style>
+      :root {
+        font-family: system-ui, -apple-system, sans-serif;
+        color-scheme: light dark;
+        --bg: light-dark(#ffffff, #111417);
+        --card: light-dark(#f8fafc, #181d22);
+        --text: light-dark(#111827, #e5e7eb);
+        --muted: light-dark(#4b5563, #9ca3af);
+        --border: light-dark(#e5e7eb, #2b323b);
+        --accent: light-dark(#047857, #34d399);
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 32px 20px 56px;
+      }
+      h1 {
+        font-size: 1.6rem;
+        margin: 0 0 6px;
+      }
+      .subtitle {
+        color: var(--muted);
+        margin: 0 0 24px;
+        font-size: 0.95rem;
+      }
+      section {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 16px 20px;
+        margin-bottom: 16px;
+      }
+      h2 {
+        font-size: 1.05rem;
+        margin: 0 0 8px;
+        color: var(--accent);
+      }
+      p, ul {
+        margin: 0;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      li {
+        margin: 4px 0;
+      }
+      footer {
+        margin-top: 28px;
+        color: var(--muted);
+        font-size: 0.85rem;
+      }
+      a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Política de Privacidade — Pacotim</h1>
+      <p class="subtitle">Última atualização: 07/12/2026 · Extensão Chrome MV3 ("Pacotim — Preço Final e Divisão de Compras")</p>
+
+      <section>
+        <h2>O que lemos</h2>
+        <p>
+          Apenas itens, preços, quantidades, impostos, fretes e cupons exibidos nas páginas de carrinho, checkout e
+          pedidos que você abre nas lojas suportadas (atualmente <code>br.shein.com</code>).
+        </p>
+      </section>
+
+      <section>
+        <h2>O que fazemos na página</h2>
+        <p>
+          Somente quando você aciona um pacote ou escolhe <strong>Descartar</strong> no painel lateral, a extensão
+          marca ou desmarca apenas os checkboxes individuais dos itens no carrinho (<code>/cart</code>), um por vez,
+          parando imediatamente se você clicar ou teclar na página. Nunca adicionamos ou removemos itens, nunca
+          mudamos quantidades e nunca clicamos em "Selecionar tudo", "Finalizar compra" ou "Pagar".
+        </p>
+      </section>
+
+      <section>
+        <h2>O que nunca lemos nem guardamos</h2>
+        <p>
+          Nunca coletamos, lemos, armazenamos ou transmitimos CPF, nome completo, endereço, telefone, e-mail, senhas
+          ou dados de pagamento. A leitura na página usa uma lista estrita de campos permitidos (allowlist) que exclui
+          qualquer dado pessoal antes de sair da página.
+        </p>
+      </section>
+
+      <section>
+        <h2>Onde os dados ficam</h2>
+        <p>
+          Tudo fica armazenado localmente no seu próprio navegador (<code>chrome.storage.local</code> para planos e
+          preferências; <code>chrome.storage.session</code> em memória para o estado da aba). Não operamos servidor
+          que receba seus dados de compras, e nenhuma informação é vendida ou compartilhada com terceiros.
+        </p>
+      </section>
+
+      <section>
+        <h2>O que baixamos</h2>
+        <p>
+          No máximo uma vez a cada 24 horas, a extensão pode consultar um arquivo JSON público e estático de
+          configuração (alíquotas de imposto, limites de frete e aviso de manutenção), sem enviar qualquer dado sobre
+          você ou seu carrinho.
+        </p>
+      </section>
+
+      <section>
+        <h2>Como apagar seus dados</h2>
+        <p>
+          Desinstalar a extensão remove todos os dados salvos localmente pelo navegador. Os dados em
+          <code>chrome.storage.session</code> também são apagados automaticamente ao fechar a aba ou o navegador.
+        </p>
+      </section>
+
+      <footer>
+        <p>Pacotim não é afiliado à Shein nem a nenhuma loja suportada. · <a href="./">Voltar</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
